@@ -100,7 +100,7 @@
   },
   "pnpm": {
     "overrides": {
-      "sodium-native": "5.1.0"
+      "sodium-native": "5.5.0"
     }
   },
   "jest": {
